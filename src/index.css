@@ -1,2 +1,167 @@
 @import "tailwindcss";
-@plugin "daisyui";
+
+:root {
+    --lv-bg-app: #f9fafb;
+    --lv-bg-sidebar: #ffffff;
+    --lv-bg-card: #ffffff;
+    --lv-bg-subtle: #f3f4f6;
+    --lv-bg-input: #ffffff;
+    --lv-bg-hover: #f1f5f9;
+    --lv-bg-active-nav: #f3f4f6;
+    --lv-bg-badge: #f1f5f9;
+    --lv-bg-btn-primary: #0f172a;
+    --lv-bg-btn-primary-hover: #1e293b;
+    --lv-bg-btn-secondary: #ffffff;
+    --lv-bg-overlay: rgba(15, 23, 42, 0.55);
+
+    --lv-text-primary: #0f172a;
+    --lv-text-secondary: #475569;
+    --lv-text-muted: #64748b;
+    --lv-text-placeholder: #94a3b8;
+    --lv-text-btn-primary: #ffffff;
+    --lv-text-btn-secondary: #0f172a;
+
+    --lv-border-subtle: #e5e7eb;
+    --lv-border-strong: #cbd5e1;
+    --lv-border-input: #e2e8f0;
+
+    --lv-shadow-card: 0 1px 2px 0 rgba(15, 23, 42, 0.04);
+    --lv-shadow-modal: 0 20px 25px -5px rgba(15, 23, 42, 0.14), 0 8px 10px -6px rgba(15, 23, 42, 0.08);
+}
+
+.dark,
+[data-theme="dark"] {
+    --lv-bg-app: #060b14;
+    --lv-bg-sidebar: #09101d;
+    --lv-bg-card: #0d1626;
+    --lv-bg-subtle: #111c30;
+    --lv-bg-input: #111b2e;
+    --lv-bg-hover: #162238;
+    --lv-bg-active-nav: #162238;
+    --lv-bg-badge: #152033;
+    --lv-bg-btn-primary: #ffffff;
+    --lv-bg-btn-primary-hover: #e2e8f0;
+    --lv-bg-btn-secondary: #111b2e;
+    --lv-bg-overlay: rgba(2, 6, 15, 0.72);
+
+    --lv-text-primary: #f8fafc;
+    --lv-text-secondary: #cbd5e1;
+    --lv-text-muted: #94a3b8;
+    --lv-text-placeholder: #64748b;
+    --lv-text-btn-primary: #09101d;
+    --lv-text-btn-secondary: #f8fafc;
+
+    --lv-border-subtle: #1b273b;
+    --lv-border-strong: #2a3a54;
+    --lv-border-input: #223047;
+
+    --lv-shadow-card: 0 1px 3px 0 rgba(0, 0, 0, 0.35);
+    --lv-shadow-modal: 0 24px 38px -8px rgba(0, 0, 0, 0.65);
+}
+
+@theme {
+    /* Semantic Surface & Text Colors (bind to CSS vars for Light/Dark switching) */
+    --color-surface-app: var(--lv-bg-app);
+    --color-surface-sidebar: var(--lv-bg-sidebar);
+    --color-surface-card: var(--lv-bg-card);
+    --color-surface-subtle: var(--lv-bg-subtle);
+    --color-surface-input: var(--lv-bg-input);
+    --color-surface-hover: var(--lv-bg-hover);
+    --color-surface-active-nav: var(--lv-bg-active-nav);
+    --color-surface-badge: var(--lv-bg-badge);
+    --color-surface-overlay: var(--lv-bg-overlay);
+
+    --color-ink-primary: var(--lv-text-primary);
+    --color-ink-secondary: var(--lv-text-secondary);
+    --color-ink-muted: var(--lv-text-muted);
+    --color-ink-placeholder: var(--lv-text-placeholder);
+
+    --color-action-primary: var(--lv-bg-btn-primary);
+    --color-action-primary-hover: var(--lv-bg-btn-primary-hover);
+    --color-action-primary-ink: var(--lv-text-btn-primary);
+    --color-action-secondary: var(--lv-bg-btn-secondary);
+    --color-action-secondary-ink: var(--lv-text-btn-secondary);
+
+    --color-border-subtle: var(--lv-border-subtle);
+    --color-border-strong: var(--lv-border-strong);
+    --color-border-input: var(--lv-border-input);
+
+    /* Fixed Auth & Semantic Accent Tokens */
+    --color-auth-canvas: #030711;
+    --color-auth-card: #09101d;
+    --color-auth-pill-bg: #0f1d36;
+    --color-auth-pill-border: #1b3158;
+    --color-auth-link: #3b82f6;
+    --color-auth-link-hover: #60a5fa;
+
+    --color-accent-react: #38bdf8;
+    --color-accent-star: #f59e0b;
+    --color-status-success: #10b981;
+    --color-status-error: #ef4444;
+
+    /* Typography */
+    --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+    --text-micro: 0.625rem;
+    /* 10px - section headers / micro labels */
+    --text-xs: 0.75rem;
+    /* 12px - descriptions, counts, captions */
+    --text-sm: 0.875rem;
+    /* 14px - body text, inputs, buttons, nav */
+    --text-base: 1rem;
+    /* 16px - card titles, modal header */
+    --text-lg: 1.125rem;
+    /* 18px - view heading ("All Bookmarks") */
+    --text-xl: 1.25rem;
+    /* 20px - sub-headings */
+    --text-2xl: 1.5rem;
+    /* 24px - auth headings */
+
+    /* Spacing & Layout Sizes */
+    --spacing-sidebar: 15rem;
+    /* 240px */
+    --spacing-topbar: 4rem;
+    /* 64px */
+    --spacing-card-p: 1rem;
+    /* 16px */
+    --spacing-modal-p: 1.5rem;
+    /* 24px */
+    --spacing-auth-p: 2rem;
+    /* 32px */
+    --spacing-grid-gap: 1.25rem;
+    /* 20px */
+    --spacing-field-gap: 1rem;
+    /* 16px */
+    --spacing-otp-box: 3rem;
+    /* 48px */
+    --spacing-modal-max: 33.75rem;
+    /* 540px */
+    --spacing-auth-max: 27.5rem;
+    /* 440px */
+
+    /* Border Radii */
+    --radius-sm: 0.375rem;
+    /* 6px - tags & badges */
+    --radius-md: 0.5rem;
+    /* 8px - buttons & inputs */
+    --radius-lg: 0.625rem;
+    /* 10px - OTP boxes & nav pills */
+    --radius-card: 0.75rem;
+    /* 12px - bookmark cards & modals */
+    --radius-auth: 1rem;
+    /* 16px - auth card container */
+    --radius-pill: 9999px;
+    /* full pill */
+
+    /* Elevation */
+    --shadow-card: var(--lv-shadow-card);
+    --shadow-modal: var(--lv-shadow-modal);
+}
+
+@layer base {
+    body {
+        font-family: var(--font-sans);
+        background-color: var(--lv-bg-app);
+        color: var(--lv-text-primary);
+    }
+}
