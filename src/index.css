@@ -61,7 +61,7 @@
 }
 
 @theme {
-    /* Semantic Surface & Text Colors (bind to CSS vars for Light/Dark switching) */
+    /* Semantic Surface & Text Colors */
     --color-surface-app: var(--lv-bg-app);
     --color-surface-sidebar: var(--lv-bg-sidebar);
     --color-surface-card: var(--lv-bg-card);
@@ -87,7 +87,7 @@
     --color-border-strong: var(--lv-border-strong);
     --color-border-input: var(--lv-border-input);
 
-    /* Fixed Auth & Semantic Accent Tokens */
+    /* Auth & Semantic Accent Tokens */
     --color-auth-canvas: #030711;
     --color-auth-card: #09101d;
     --color-auth-pill-bg: #0f1d36;
@@ -104,55 +104,32 @@
     --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
 
     --text-micro: 0.625rem;
-    /* 10px - section headers / micro labels */
     --text-xs: 0.75rem;
-    /* 12px - descriptions, counts, captions */
     --text-sm: 0.875rem;
-    /* 14px - body text, inputs, buttons, nav */
     --text-base: 1rem;
-    /* 16px - card titles, modal header */
     --text-lg: 1.125rem;
-    /* 18px - view heading ("All Bookmarks") */
     --text-xl: 1.25rem;
-    /* 20px - sub-headings */
     --text-2xl: 1.5rem;
-    /* 24px - auth headings */
 
     /* Spacing & Layout Sizes */
     --spacing-sidebar: 15rem;
-    /* 240px */
     --spacing-topbar: 4rem;
-    /* 64px */
     --spacing-card-p: 1rem;
-    /* 16px */
     --spacing-modal-p: 1.5rem;
-    /* 24px */
     --spacing-auth-p: 2rem;
-    /* 32px */
     --spacing-grid-gap: 1.25rem;
-    /* 20px */
     --spacing-field-gap: 1rem;
-    /* 16px */
     --spacing-otp-box: 3rem;
-    /* 48px */
     --spacing-modal-max: 33.75rem;
-    /* 540px */
     --spacing-auth-max: 27.5rem;
-    /* 440px */
 
     /* Border Radii */
     --radius-sm: 0.375rem;
-    /* 6px - tags & badges */
     --radius-md: 0.5rem;
-    /* 8px - buttons & inputs */
     --radius-lg: 0.625rem;
-    /* 10px - OTP boxes & nav pills */
     --radius-card: 0.75rem;
-    /* 12px - bookmark cards & modals */
     --radius-auth: 1rem;
-    /* 16px - auth card container */
     --radius-pill: 9999px;
-    /* full pill */
 
     /* Elevation */
     --shadow-card: var(--lv-shadow-card);

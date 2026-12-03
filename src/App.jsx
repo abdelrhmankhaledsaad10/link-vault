@@ -1,7 +1,5 @@
+import AppRouter from "./routes/AppRouter";
+
 export default function App() {
-  return (
-    <>
-      <h2>welcome To My App</h2>
-    </>
-  );
+  return <AppRouter />;
 }
