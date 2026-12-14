@@ -5,11 +5,13 @@ import RegisterPage from "../pages/auth/RegisterPage";
 import ForgotPasswordPage from "../pages/auth/ForgotPasswordPage";
 import OtpVerificationPage from "../pages/auth/OtpVerificationPage";
 import ResetPasswordPage from "../pages/auth/ResetPasswordPage";
+import HomePage from "../pages/auth/HomePage";
 
 export default function AppRouter() {
   return (
     <BrowserRouter>
       <Routes>
+        <Route path="/Home" element={<HomePage />} />
         <Route element={<AuthLayout />}>
           <Route path="/login" element={<LoginPage />} />
           <Route path="/register" element={<RegisterPage />} />

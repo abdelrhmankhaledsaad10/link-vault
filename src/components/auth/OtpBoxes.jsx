@@ -21,7 +21,7 @@ export default function OtpBoxes({ otp, setOtp }) {
   };
 
   return (
-    <div className="flex items-center justify-between gap-2">
+    <div className="flex items-center justify-center gap-3">
       {otp.map((digit, i) => (
         <input
           key={i}
